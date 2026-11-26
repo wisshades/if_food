@@ -14,7 +14,7 @@ namespace IF_FOOD
     {
         //List<Produto> l_Prod;
         List<string> Lista;
-        
+
 
         public w_Imp_Lista()
         {
@@ -40,6 +40,11 @@ namespace IF_FOOD
                 //lb_Lista.Items.Add("Cód: "+P.Codigo + " Descr.:"+ P.Desc + " Qtde.:"+P.Qtde + " Preço: " +P.Preco);
                 lb_Lista.Items.Add(S);
             }
+
+        }
+
+        private void lb_Lista_SelectedIndexChanged(object sender, EventArgs e)
+        {
 
         }
     }

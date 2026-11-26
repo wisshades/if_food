@@ -104,8 +104,7 @@ namespace IF_FOOD
 
                     if (cpf == "53968518802" || cpf == "01234567890")
                     {
-                        MessageBox.Show("Bem-vindo, administrador!");
-
+                        
                         this.Hide();
 
                         try

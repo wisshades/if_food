@@ -34,19 +34,12 @@
             btn_relatorio = new Button();
             btn_produtos = new Button();
             btn_Dashbord = new Button();
-            dataGridView1 = new DataGridView();
-            Id = new DataGridViewTextBoxColumn();
-            nome = new DataGridViewTextBoxColumn();
-            categoria = new DataGridViewTextBoxColumn();
-            Preço = new DataGridViewTextBoxColumn();
-            Quantidade = new DataGridViewTextBoxColumn();
-            Descricao = new DataGridViewTextBoxColumn();
             btn_adicionar = new Button();
             txt_Pesquisar = new TextBox();
             lbl_menuAdm = new Label();
+            lbl_imprimir = new ListBox();
             panelMenuAdm.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // panelMenuAdm
@@ -109,63 +102,6 @@
             btn_Dashbord.UseVisualStyleBackColor = true;
             btn_Dashbord.Click += btn_Dashbord_Click;
             // 
-            // dataGridView1
-            // 
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Id, nome, categoria, Preço, Quantidade, Descricao });
-            dataGridView1.Location = new Point(213, 138);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(802, 499);
-            dataGridView1.TabIndex = 1;
-            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
-            // 
-            // Id
-            // 
-            Id.DataPropertyName = "ID_PRODUTO";
-            Id.HeaderText = "ID";
-            Id.MinimumWidth = 6;
-            Id.Name = "Id";
-            Id.Width = 125;
-            // 
-            // nome
-            // 
-            nome.DataPropertyName = "NOME_PROD";
-            nome.HeaderText = "NOME";
-            nome.MinimumWidth = 6;
-            nome.Name = "nome";
-            nome.Width = 125;
-            // 
-            // categoria
-            // 
-            categoria.DataPropertyName = "CATEGORIA";
-            categoria.HeaderText = "CATEGORIA";
-            categoria.MinimumWidth = 6;
-            categoria.Name = "categoria";
-            categoria.Width = 125;
-            // 
-            // Preço
-            // 
-            Preço.DataPropertyName = "PRECO";
-            Preço.HeaderText = "PREÇO";
-            Preço.MinimumWidth = 6;
-            Preço.Name = "Preço";
-            Preço.Width = 125;
-            // 
-            // Quantidade
-            // 
-            Quantidade.HeaderText = "QUANTIDADE";
-            Quantidade.MinimumWidth = 6;
-            Quantidade.Name = "Quantidade";
-            Quantidade.Width = 125;
-            // 
-            // Descricao
-            // 
-            Descricao.HeaderText = "DESC_PRODUTO";
-            Descricao.MinimumWidth = 6;
-            Descricao.Name = "Descricao";
-            Descricao.Width = 125;
-            // 
             // btn_adicionar
             // 
             btn_adicionar.Location = new Point(728, 61);
@@ -193,22 +129,29 @@
             lbl_menuAdm.TabIndex = 4;
             lbl_menuAdm.Text = "MENU GERENCIAR";
             // 
+            // lbl_imprimir
+            // 
+            lbl_imprimir.FormattingEnabled = true;
+            lbl_imprimir.Location = new Point(222, 142);
+            lbl_imprimir.Name = "lbl_imprimir";
+            lbl_imprimir.Size = new Size(762, 464);
+            lbl_imprimir.TabIndex = 5;
+            // 
             // w_MenuAdm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1182, 649);
+            Controls.Add(lbl_imprimir);
             Controls.Add(lbl_menuAdm);
             Controls.Add(txt_Pesquisar);
             Controls.Add(btn_adicionar);
-            Controls.Add(dataGridView1);
             Controls.Add(panelMenuAdm);
             Name = "w_MenuAdm";
             Text = "MenuAdm";
             Load += w_MenuAdm_Load;
             panelMenuAdm.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -216,7 +159,6 @@
         #endregion
 
         private Panel panelMenuAdm;
-        private DataGridView dataGridView1;
         private Button btn_adicionar;
         private TextBox txt_Pesquisar;
         private Button btn_Dashbord;
@@ -225,11 +167,6 @@
         private Button btn_produtos;
         private Label lbl_menuAdm;
         private PictureBox pictureBox1;
-        private DataGridViewTextBoxColumn Id;
-        private DataGridViewTextBoxColumn nome;
-        private DataGridViewTextBoxColumn categoria;
-        private DataGridViewTextBoxColumn Preço;
-        private DataGridViewTextBoxColumn Quantidade;
-        private DataGridViewTextBoxColumn Descricao;
+        private ListBox lbl_imprimir;
     }
 }

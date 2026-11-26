@@ -6,6 +6,7 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Controls;
 using System.Windows.Forms;
 
 namespace IF_FOOD
@@ -28,20 +29,32 @@ namespace IF_FOOD
             {
                 using (OracleConnection conn = ConexaoOracle.ObterConexao())
                 {
-                    string sql = "SELECT ID_PRODUTO, NOME_PROD, CATEGORIA, PRECO, QTDE, DESC_PRODUTO, IMAGEM FROM G6_PRODUTO";
+                    string sql = "SELECT ID_PRODUTO, NOME_PROD, CATEGORIA, PRECO, QTDE, DESC_PRODUTO, IMAGEM FROM G6_PRODUTO ORDER BY ID_PRODUTO ASC";
 
                     using (OracleDataAdapter adapter = new OracleDataAdapter(sql, conn))
                     {
                         DataTable dt = new DataTable();
                         adapter.Fill(dt);
 
-                        dataGridView1.DataSource = dt;
+                        lbl_imprimir.Items.Clear();
+
+                        foreach (DataRow linha in dt.Rows)
+                        {
+                            string produto = "ID: " + linha["ID_PRODUTO"] +
+                                             " | " + linha["NOME_PROD"] +
+                                             " | " + linha["CATEGORIA"] +
+                                             " | R$ " + linha["PRECO"] +
+                                             " | Quantidade: " + linha["QTDE"];
+
+                            lbl_imprimir.Items.Add(produto);
+                        }
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Erro ao carregar os produtos: " + ex.Message, "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Erro ao carregar os produtos: " + ex.Message,
+                    "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
