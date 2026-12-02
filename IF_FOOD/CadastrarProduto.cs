@@ -247,7 +247,6 @@ namespace IF_FOOD
 
         private void cb_categoria_SelectedIndexChanged(object sender, EventArgs e)
         {
-
         }
 
         private void pb_cad_Click(object sender, EventArgs e)
