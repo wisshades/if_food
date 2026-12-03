@@ -82,7 +82,13 @@
             panelCardapio.Dock = DockStyle.Left;
             panelCardapio.Location = new Point(0, 0);
             panelCardapio.Name = "panelCardapio";
-            panelCardapio.Size = new Size(251, 800);
+            panelCardapio.Size = new Size(220, 658);
+=========
+            panelCardapio.Location = new Point(2, 3);
+            panelCardapio.Margin = new Padding(3, 2, 3, 2);
+            panelCardapio.Name = "panelCardapio";
+            panelCardapio.Size = new Size(145, 521);
+>>>>>>>>> Temporary merge branch 2
             panelCardapio.TabIndex = 0;
             // 
             // btn_Sair
@@ -225,14 +231,37 @@
             lbl_Cardapio.TabIndex = 5;
             lbl_Cardapio.Text = "Cardápio";
             lbl_Cardapio.Click += lbl_Cardapio_Click;
+=========
+            lbl_Cardapio.Font = new Font("Microsoft Sans Serif", 25.8000011F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            lbl_Cardapio.Location = new Point(208, 64);
+            lbl_Cardapio.Name = "lbl_Cardapio";
+            lbl_Cardapio.Size = new Size(165, 39);
+            lbl_Cardapio.TabIndex = 5;
+            lbl_Cardapio.Text = "Cardápio";
+            // 
+            // txt_Pesquisa
+            // 
+            txt_Pesquisa.Location = new Point(736, 82);
+            txt_Pesquisa.Margin = new Padding(3, 2, 3, 2);
+            txt_Pesquisa.Name = "txt_Pesquisa";
+            txt_Pesquisa.Size = new Size(208, 23);
+            txt_Pesquisa.TabIndex = 6;
+>>>>>>>>> Temporary merge branch 2
             // 
             // flowLayoutPanel1
             // 
             flowLayoutPanel1.AutoScroll = true;
-            flowLayoutPanel1.ForeColor = Color.Black;
-            flowLayoutPanel1.Location = new Point(291, 267);
+<<<<<<<<< Temporary merge branch 1
+            flowLayoutPanel1.Location = new Point(255, 200);
+            flowLayoutPanel1.Margin = new Padding(3, 2, 3, 2);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(1017, 533);
+            flowLayoutPanel1.Size = new Size(890, 400);
+=========
+            flowLayoutPanel1.Location = new Point(185, 139);
+            flowLayoutPanel1.Margin = new Padding(3, 2, 3, 2);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(821, 321);
+>>>>>>>>> Temporary merge branch 2
             flowLayoutPanel1.TabIndex = 7;
             flowLayoutPanel1.Paint += flowLayoutPanel1_Paint;
             // 
@@ -374,7 +403,11 @@
             AutoScroll = true;
             AutoSize = true;
             BackColor = Color.FromArgb(248, 245, 250);
-            ClientSize = new Size(1220, 706);
+            ClientSize = new Size(1166, 658);
+=========
+            ClientSize = new Size(1034, 523);
+            Controls.Add(flowLayoutPanel1);
+>>>>>>>>> Temporary merge branch 2
             Controls.Add(txt_Pesquisa);
             Controls.Add(lbl_SubtituloCardapio);
             Controls.Add(panelCabecalho);

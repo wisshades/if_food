@@ -31,9 +31,6 @@
             panelMenuAdm = new Panel();
             pictureBox1 = new PictureBox();
             btn_sair = new Button();
-            btn_relatorio = new Button();
-            btn_produtos = new Button();
-            btn_Dashbord = new Button();
             btn_adicionar = new Button();
             txt_Pesquisar = new TextBox();
             lbl_menuAdm = new Label();
@@ -47,9 +44,6 @@
             panelMenuAdm.BackColor = Color.FromArgb(64, 0, 64);
             panelMenuAdm.Controls.Add(pictureBox1);
             panelMenuAdm.Controls.Add(btn_sair);
-            panelMenuAdm.Controls.Add(btn_relatorio);
-            panelMenuAdm.Controls.Add(btn_produtos);
-            panelMenuAdm.Controls.Add(btn_Dashbord);
             panelMenuAdm.Location = new Point(6, 7);
             panelMenuAdm.Name = "panelMenuAdm";
             panelMenuAdm.Size = new Size(167, 630);
@@ -72,35 +66,6 @@
             btn_sair.Text = "Sair";
             btn_sair.UseVisualStyleBackColor = true;
             btn_sair.Click += btn_sair_Click;
-            // 
-            // btn_relatorio
-            // 
-            btn_relatorio.Location = new Point(6, 354);
-            btn_relatorio.Name = "btn_relatorio";
-            btn_relatorio.Size = new Size(158, 54);
-            btn_relatorio.TabIndex = 2;
-            btn_relatorio.Text = "Relatórios";
-            btn_relatorio.UseVisualStyleBackColor = true;
-            // 
-            // btn_produtos
-            // 
-            btn_produtos.Location = new Point(6, 294);
-            btn_produtos.Name = "btn_produtos";
-            btn_produtos.Size = new Size(158, 54);
-            btn_produtos.TabIndex = 1;
-            btn_produtos.Text = "Produtos";
-            btn_produtos.UseVisualStyleBackColor = true;
-            btn_produtos.Click += btn_produtos_Click;
-            // 
-            // btn_Dashbord
-            // 
-            btn_Dashbord.Location = new Point(6, 234);
-            btn_Dashbord.Name = "btn_Dashbord";
-            btn_Dashbord.Size = new Size(158, 54);
-            btn_Dashbord.TabIndex = 0;
-            btn_Dashbord.Text = "DashBoard";
-            btn_Dashbord.UseVisualStyleBackColor = true;
-            btn_Dashbord.Click += btn_Dashbord_Click;
             // 
             // btn_adicionar
             // 
@@ -125,9 +90,8 @@
             lbl_menuAdm.Font = new Font("Showcard Gothic", 19.8000011F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             lbl_menuAdm.Location = new Point(222, 18);
             lbl_menuAdm.Name = "lbl_menuAdm";
-            lbl_menuAdm.Size = new Size(317, 43);
+            lbl_menuAdm.Size = new Size(0, 43);
             lbl_menuAdm.TabIndex = 4;
-            lbl_menuAdm.Text = "MENU GERENCIAR";
             // 
             // lbl_imprimir
             // 
@@ -148,7 +112,7 @@
             Controls.Add(btn_adicionar);
             Controls.Add(panelMenuAdm);
             Name = "w_MenuAdm";
-            Text = "MenuAdm";
+            Text = "Menu de Administração";
             Load += w_MenuAdm_Load;
             panelMenuAdm.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
@@ -161,10 +125,7 @@
         private Panel panelMenuAdm;
         private Button btn_adicionar;
         private TextBox txt_Pesquisar;
-        private Button btn_Dashbord;
         private Button btn_sair;
-        private Button btn_relatorio;
-        private Button btn_produtos;
         private Label lbl_menuAdm;
         private PictureBox pictureBox1;
         private ListBox lbl_imprimir;

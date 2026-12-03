@@ -27,7 +27,7 @@ namespace IF_FOOD
             string cpf = Regex.Replace(tb_Cpf.Text.Trim(), @"\D", "");
             string senha = tb_Senha.Text;
 
-            if (cpf == ""|| senha == "")
+            if (cpf == "" || senha == "")
             {
                 MessageBox.Show("Preencha o CPF e a senha!");
                 return;
@@ -104,7 +104,7 @@ namespace IF_FOOD
 
                     if (cpf == "53968518802" || cpf == "01234567890")
                     {
-                        
+
                         this.Hide();
 
                         try
@@ -119,14 +119,14 @@ namespace IF_FOOD
                     }
                     else
                     {
-                        MessageBox.Show("Login realizado com sucesso!");
+
 
                         this.Hide();
 
                         try
                         {
-                            w_Lista_Pedidos telaPedido = new w_Lista_Pedidos();
-                            telaPedido.ShowDialog();
+                            w_cardapio cardapio = new w_cardapio();
+                            cardapio.ShowDialog();
                         }
                         finally
                         {
@@ -212,6 +212,11 @@ namespace IF_FOOD
         }
 
         private void p_Login_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void w_Principal_Load_1(object sender, EventArgs e)
         {
 
         }

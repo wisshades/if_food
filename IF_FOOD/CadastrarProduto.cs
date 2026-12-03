@@ -23,13 +23,13 @@ namespace IF_FOOD
 
             try
             {
-       
+
 
                 string nome = txt_nome.Text.Trim();
                 string categoria = cb_categoria.Text.Trim();
                 string descricao = txt_desc.Text.Trim();
 
-                
+
 
                 if (nome == "" ||
                     categoria == "" ||
@@ -42,7 +42,7 @@ namespace IF_FOOD
                     return;
                 }
 
-                
+
                 if (nome.Length > 40)
                 {
                     MessageBox.Show("O nome deve ter no máximo 40 caracteres!");
@@ -61,7 +61,7 @@ namespace IF_FOOD
                     return;
                 }
 
-               
+
                 decimal preco;
 
                 CultureInfo cultura = txt_preco.Text.Contains(",")
@@ -267,6 +267,11 @@ namespace IF_FOOD
                     pb_cad.Load();
                 }
             }
+        }
+
+        private void lbl_cadastro_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
